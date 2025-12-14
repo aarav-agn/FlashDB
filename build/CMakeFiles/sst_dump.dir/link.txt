@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -Wl,--dependency-file=CMakeFiles/sst_dump.dir/link.d CMakeFiles/sst_dump.dir/src/sst_dump.cpp.o -o sst_dump

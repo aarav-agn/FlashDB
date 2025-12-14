@@ -1,0 +1,1 @@
+/usr/bin/c++  -O3 -Wl,--dependency-file=CMakeFiles/flashdb.dir/link.d CMakeFiles/flashdb.dir/src/main.cpp.o -o flashdb

@@ -1,0 +1,4 @@
+/home/aarav_28/Desktop/Aarav/code/flashdb/build/CMakeFiles/flashdb.dir
+/home/aarav_28/Desktop/Aarav/code/flashdb/build/CMakeFiles/sst_dump.dir
+/home/aarav_28/Desktop/Aarav/code/flashdb/build/CMakeFiles/edit_cache.dir
+/home/aarav_28/Desktop/Aarav/code/flashdb/build/CMakeFiles/rebuild_cache.dir
